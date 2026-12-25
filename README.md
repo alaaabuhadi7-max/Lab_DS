@@ -1,1 +1,1 @@
-# Lab_DS
+# DSLabs
